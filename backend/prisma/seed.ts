@@ -4,6 +4,12 @@ import bcrypt from 'bcryptjs';
 const prisma = new PrismaClient();
 
 async function main() {
+  const cityCount = await prisma.city.count();
+  if (cityCount > 0) {
+    console.log('✅ Database already contains data. Skipping seed wipe to preserve existing records.');
+    return;
+  }
+
   console.log('🌱 Seeding Cities, Hotels, and Menus with Diet/Special Food...');
 
   // Wipe previous data

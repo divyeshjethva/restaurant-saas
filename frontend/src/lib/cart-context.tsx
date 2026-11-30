@@ -1,7 +1,7 @@
 'use client';
 
 import React, { createContext, useContext, useState, useEffect } from 'react';
-import { CartItem, MenuItem, MenuItemAddon, MenuItemVariant } from '@/types';
+import { CartItem, MenuItem, MenuItemAddon, MenuItemVariant } from '../types';
 
 interface CartContextType {
   items: CartItem[];

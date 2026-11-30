@@ -2,8 +2,8 @@
 
 import React, { useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { useCart } from '@/lib/cart-context';
-import { placeOrder } from '@/lib/api';
+import { useCart } from '../lib/cart-context';
+import { placeOrder } from '../lib/api';
 import {
   X,
   ShoppingBag,

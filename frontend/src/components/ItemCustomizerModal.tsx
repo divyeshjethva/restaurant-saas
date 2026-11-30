@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import { MenuItem, MenuItemAddon, MenuItemVariant } from '@/types';
+import { MenuItem, MenuItemAddon, MenuItemVariant } from '../types';
 import { X, Sparkles, Salad, Flame, Check, Info } from 'lucide-react';
 
 interface ItemCustomizerModalProps {

@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { Restaurant } from '@/types';
+import { Restaurant } from '../types';
 import { Star, MapPin, Sparkles, Salad, ArrowRight } from 'lucide-react';
 
 interface HotelCardProps {

@@ -1,10 +1,10 @@
 'use client';
 
 import React, { useEffect, useState } from 'react';
-import { City, Restaurant } from '@/types';
-import { fetchCities, fetchRestaurants } from '@/lib/api';
-import CitySelector from '@/components/CitySelector';
-import HotelCard from '@/components/HotelCard';
+import { City, Restaurant } from '../types';
+import { fetchCities, fetchRestaurants } from '../lib/api';
+import CitySelector from '../components/CitySelector';
+import HotelCard from '../components/HotelCard';
 import {
   UtensilsCrossed,
   Search,

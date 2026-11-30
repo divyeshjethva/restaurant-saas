@@ -3,7 +3,7 @@
 import React, { useState, useEffect, Suspense } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import Link from 'next/link';
-import { loginUser, registerUser, fetchCities } from '@/lib/api';
+import { loginUser, registerUser, fetchCities } from '../../lib/api';
 import {
   UtensilsCrossed,
   Building2,

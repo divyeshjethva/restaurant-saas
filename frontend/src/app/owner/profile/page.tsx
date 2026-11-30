@@ -26,7 +26,7 @@ import {
   AlertTriangle,
   BadgeCheck,
 } from 'lucide-react';
-import { fetchOwnerProfile, updateOwnerFullProfile, submitKycVerification } from '@/lib/api';
+import { fetchOwnerProfile, updateOwnerFullProfile, submitKycVerification } from '../../../lib/api';
 
 export default function OwnerProfilePage() {
   const router = useRouter();

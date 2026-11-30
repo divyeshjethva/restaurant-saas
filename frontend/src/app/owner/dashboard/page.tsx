@@ -14,7 +14,7 @@ import {
   fetchSubscriptionPlans,
   subscribeToPlan,
   fetchSmartAnalytics,
-} from '@/lib/api';
+} from '../../../lib/api';
 import {
   UtensilsCrossed,
   Building2,

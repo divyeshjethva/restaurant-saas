@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import { City } from '@/types';
+import { City } from '../types';
 import { MapPin } from 'lucide-react';
 
 interface CitySelectorProps {

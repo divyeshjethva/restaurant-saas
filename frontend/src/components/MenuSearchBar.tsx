@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState, useRef, useEffect } from 'react';
-import { MenuItem, MenuCategory } from '@/types';
+import { MenuItem, MenuCategory } from '../types';
 import { Search, X, Sparkles, Salad, ArrowRight, UtensilsCrossed } from 'lucide-react';
 
 interface MenuSearchBarProps {

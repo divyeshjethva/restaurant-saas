@@ -10,7 +10,8 @@
     "prisma:generate": "prisma generate",
     "prisma:push": "prisma db push",
     "prisma:seed": "ts-node prisma/seed.ts",
-    "db:setup": "prisma db push && ts-node prisma/seed.ts"
+    "db:setup": "prisma db push && ts-node prisma/seed.ts",
+    "render:build": "prisma generate && prisma db push && ts-node prisma/seed.ts && tsc"
   },
   "dependencies": {
     "@prisma/client": "^5.22.0",

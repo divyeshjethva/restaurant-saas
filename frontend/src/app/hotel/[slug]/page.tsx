@@ -3,10 +3,10 @@
 import React, { useEffect, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import Link from 'next/link';
-import { Restaurant, MenuItem, MenuCategory } from '@/types';
-import { fetchRestaurantMenu } from '@/lib/api';
-import ItemCustomizerModal from '@/components/ItemCustomizerModal';
-import MenuSearchBar from '@/components/MenuSearchBar';
+import { Restaurant, MenuItem, MenuCategory } from '../../../types';
+import { fetchRestaurantMenu } from '../../../lib/api';
+import ItemCustomizerModal from '../../../components/ItemCustomizerModal';
+import MenuSearchBar from '../../../components/MenuSearchBar';
 import {
   MapPin,
   Star,

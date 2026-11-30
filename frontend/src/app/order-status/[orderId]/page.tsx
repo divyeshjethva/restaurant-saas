@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { fetchOrderStatus } from '@/lib/api';
+import { fetchOrderStatus } from '../../../lib/api';
 import {
   CheckCircle2,
   Clock,
